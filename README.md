@@ -15,6 +15,11 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/samuel6183/kenya-monetary-policy-analysis/blob/main/notebooks/Research_Analysis.ipynb)
 
+
+![Focus](https://img.shields.io/badge/Focus-Economic%20Research-17698a) ![Scope](https://img.shields.io/badge/Scope-Official%20CBK%20%2B%20KNBS%20Data-405c87) ![Stack](https://img.shields.io/badge/Stack-Python-0d766e)
+
+**Explore:** [Research paper](RESEARCH_PAPER.pdf) · [Executed notebook](notebooks/Research_Analysis.ipynb) · [Dataset](data/processed/kenya_monetary_policy_audited.csv)
+
 </div>
 
 ## Abstract
